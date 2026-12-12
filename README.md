@@ -11,7 +11,7 @@ A simple web-based **Poster Editor** built using **HTML, CSS, and JavaScript**. 
 * Move and resize elements
 * Simple and responsive editor interface
 
-## Technologies Used.    
+## Technologies Used
 
 * HTML5
 * CSS3
